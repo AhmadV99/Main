@@ -288,23 +288,6 @@ return {
     },
   },
 
-  [9584852943] = { -- +1 Speed Keyboard Escape
-    ["Linkvertise"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Linkvertise-TvHBCBqhGNCg",
-      Icon = 122637139040192,
-    },
-
-    ["LootLabs"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Lootlabs_3-xOZONiLFuLrY",
-      Icon = 81598390322167,
-    },
-
-    ["Work.ink"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Workink-AaIaLIEtfopE",
-      Icon = 137084367454843,
-    },
-  },
-
   [10200395747] = { -- Grow A Garden 2
     ["Linkvertise"] = {
       Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Linkvertise-jOqPFgJvjYNe",
@@ -340,57 +323,6 @@ return {
   },
 
   [66654135] = { -- Murder Mystery 2
-    ["Linkvertise"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Linkvertise-TvHBCBqhGNCg",
-      Icon = 122637139040192,
-    },
-
-    ["LootLabs"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Lootlabs_3-xOZONiLFuLrY",
-      Icon = 81598390322167,
-    },
-
-    ["Work.ink"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Workink-AaIaLIEtfopE",
-      Icon = 137084367454843,
-    },
-  },
-
-  [10563114921] = { -- Steal An Egg
-    ["Linkvertise"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Linkvertise-jOqPFgJvjYNe",
-      Icon = 122637139040192,
-    },
-
-    ["LootLabs"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Lootlabs_3-xOZONiLFuLrY",
-      Icon = 81598390322167,
-    },
-
-    ["Work.ink"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Workink-AaIaLIEtfopE",
-      Icon = 137084367454843,
-    },
-  },
-
-  [10766972131] = { -- Throw Food For Animals
-    ["Linkvertise"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Linkvertise-jOqPFgJvjYNe",
-      Icon = 122637139040192,
-    },
-
-    ["LootLabs"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Lootlabs_3-xOZONiLFuLrY",
-      Icon = 81598390322167,
-    },
-
-    ["Work.ink"] = {
-      Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Workink-AaIaLIEtfopE",
-      Icon = 137084367454843,
-    },
-  },
-
-  [10769671316] = { -- Survive Your Ideas
     ["Linkvertise"] = {
       Url = "https://ads.luarmor.net/get_key?for=Speed_Hub_X_Linkvertise-TvHBCBqhGNCg",
       Icon = 122637139040192,
